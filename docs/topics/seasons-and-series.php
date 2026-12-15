@@ -130,11 +130,31 @@ if ( ! defined('ABSPATH')) {
     to the one after it, if there is one.
   </li>
   <li>
-    <strong>4. Check the home page.</strong> What is on stage now follows the production dates by
-    itself, but the home page's season section is set on the home page's own blocks, so it may
-    still be showing the old season. Ask whoever looks after the home page if it needs moving on.
+    <strong>4. Fill in the new season's own fields</strong> — Resident Playwright, Season Producers,
+    Associate Season Producers and OTR Sponsors on the season term. The series headers on the season
+    page read the producers from here.
+  </li>
+  <li>
+    <strong>5. Move the finished season's page under Past Productions.</strong> Open the old season's
+    page and, in the editor sidebar under <strong>Page → Parent</strong>, change <strong>Onstage</strong>
+    to <strong>Past Productions</strong>. Every earlier season page already sits there.
+  </li>
+  <li>
+    <strong>6. Update the menus.</strong> Season links live in four navigation menus — <strong>Main
+    Menu</strong>, <strong>Main Menu [megamenu]</strong>, <strong>Onstage</strong> and <strong>Footer
+    menu</strong>. An administrator edits them under <strong>Appearance → Editor → Navigation</strong>: add the new
+    season and drop the oldest one.
+  </li>
+  <li>
+    <strong>7. Repoint the home page's season rows.</strong> What is on stage now follows the
+    production dates by itself, but <strong>Next Up</strong> and the <strong>Next Season</strong> cards
+    are limited to named seasons on the home page's own blocks. <?php chance_manual_see('home-page', 'The home page'); ?>
+    has the steps.
   </li>
 </ul>
+
+<?php chance_manual_go('admin.php?page=season-settings', 'Open Season Settings'); ?>
+<?php chance_manual_go('site-editor.php?p=%2Fnavigation', 'Open the navigation menus'); ?>
 
 <p>
   Nothing needs deleting. Old seasons stay exactly where they are, and their pages keep working.

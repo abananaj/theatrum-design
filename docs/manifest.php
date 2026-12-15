@@ -136,6 +136,10 @@ return [
         'key'     => true,
         'screens' => ['edit-wp_block'],
       ],
+      'home-page'          => [
+        'title'   => __('The home page', 'theatrum-admin'),
+        'summary' => __('What each home page box shows, the Featured Post pin, and the two rows to move on each season.', 'theatrum-admin'),
+      ],
       'seasons-and-series' => [
         'title'   => __('Seasons and series', 'theatrum-admin'),
         'summary' => __('How a season page is assembled and how to move the site on to a new season.', 'theatrum-admin'),

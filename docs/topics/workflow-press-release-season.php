@@ -27,6 +27,17 @@ if ( ! defined('ABSPATH')) {
   As before — upload it and tick <strong>Att. Categories → Press Release</strong>.
 </p>
 
+<div class="notice notice-info inline ct-manual__warning">
+  <p>
+    <strong>The link text is the file's Title.</strong> The Press Room lists season releases by the
+    <strong>Title</strong> the PDF has in the Media Library, word for word — so a file titled
+    “PR_2026_final-v3” is exactly what visitors see. Before attaching it, open the file in the
+    <a href="<?php echo esc_url(admin_url('upload.php')); ?>">Media Library</a> and give it a clear
+    Title, such as “2026 Season Announcement”. You can change the Title at any time; the link text
+    follows.
+  </p>
+</div>
+
 <h2>2. Open the season</h2>
 
 <?php chance_manual_go('edit-tags.php?taxonomy=season', 'Open Seasons → All Seasons'); ?>

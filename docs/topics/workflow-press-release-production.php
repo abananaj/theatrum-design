@@ -37,6 +37,13 @@ if ( ! defined('ABSPATH')) {
   be changed afterwards.
 </p>
 
+<p>
+  Then give it a clear <strong>Title</strong> in the Media Library too, such as “Once — Press
+  Release”. Wherever a file is listed by name rather than behind a fixed button — the season lists in
+  the Press Room, or a Meta File block set to <strong>Link text: File title</strong> — the Title is
+  the link text visitors read. Unlike the filename, the Title can be changed later.
+</p>
+
 <h2>2. Attach it to the show</h2>
 
 <p>
