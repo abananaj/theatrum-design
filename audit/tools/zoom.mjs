@@ -1,0 +1,11 @@
+import { chromium } from 'playwright';
+const [, , url, width, x, y, w, h, outPath] = process.argv;
+const browser = await chromium.launch();
+const page = await browser.newPage({ viewport: { width: Number(width), height: 900 }, ignoreHTTPSErrors: true });
+await page.addInitScript(() => localStorage.setItem('feedbucket-data', JSON.stringify({ onboarded: true })));
+await page.goto(url, { waitUntil: 'load', timeout: 30000 });
+await page.addStyleTag({ content: 'footer.site-footer .is-position-absolute { display: none !important; } feedbucket-app { display: none !important; }' });
+await page.waitForTimeout(800);
+await page.screenshot({ path: outPath, fullPage: true, clip: { x: Number(x), y: Number(y), width: Number(w), height: Number(h) } });
+await browser.close();
+console.log('saved', outPath);

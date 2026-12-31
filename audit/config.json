@@ -1,0 +1,96 @@
+{
+  "runMonths": ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sept", "oct", "nov", "dec"],
+  "nodeBin": "",
+
+  "viewports": {
+    "1_desktop": 1440,
+    "2_tablet": 782,
+    "3_mobile": 480
+  },
+  "viewportHeight": 900,
+
+  "capture": {
+    "concurrency": 4,
+    "settleMs": 1200,
+    "scrollStepPx": 400,
+    "scrollPauseMs": 120,
+    "timeoutMs": 45000,
+    "blankTextThreshold": 0,
+    "hideCss": "footer.site-footer .is-position-absolute { display: none !important; } feedbucket-app { display: none !important; }"
+  },
+
+  "hosts": {
+    "page":       { "post": "@front" },
+    "artist":     { "post": 48383 },
+    "class":      { "post": 65782 },
+    "event":      { "post": 98367 },
+    "production": { "post": 58471 },
+    "supporter":  { "post": 11878 },
+    "venue":      { "post": 49 },
+    "post":       { "post": 60927 },
+    "parentpage": { "post": 22344 },
+    "seasonpage": { "post": 63107 },
+    "season":     { "term": 90, "taxonomy": "season" },
+    "term":       { "term": 34, "taxonomy": "category" }
+  },
+
+  "hostOverrides": {
+    "106748": "season",
+    "106744": "term",
+    "104096": "parentpage",
+    "104092": "seasonpage",
+    "105849": "parentpage"
+  },
+
+  "nesting": {
+    "dir": ".audit/patterns",
+    "file": "PATTERN_NESTING.md",
+    "postTypes": ["page", "production", "event", "post"],
+    "postStatuses": ["publish", "private"],
+    "listAll": ["page"],
+    "themeDirs": ["templates", "parts"],
+    "maxDepth": 12,
+    "abandonedTitleWords": ["detach", "XXX"]
+  },
+
+  "presets": {
+    "pattern": {
+      "postType": "wp_block",
+      "taxonomy": "wp_pattern_category",
+      "dir": "patterns",
+      "resolveHost": true,
+      "previewQueryVar": "ctpattern",
+      "excludeTerms": ["archived"],
+      "fallbackDir": "uncategorized",
+      "editUrl": "site-editor.php?postType=wp_block&postId={id}&canvas=edit",
+      "folders": {}
+    },
+
+    "page": {
+      "postType": "page",
+      "taxonomy": "post_tag",
+      "dir": "pages",
+      "organizeTermSlugs": ["form", "table", "query", "season", "series", "text", "parent", "cover", "magazine", "mini-grid", "2-column", "members"],
+      "excludeIds": [64289, 104917, 104956, 105753, 104918, 63116, 51680],
+      "fallbackDir": "untagged",
+      "editUrl": "post.php?post={id}&action=edit",
+      "folders": {}
+    },
+
+    "template": {
+      "dir": "templates",
+      "editUrl": "site-editor.php?postType=wp_template&postId=chance-ollie//{file}&canvas=edit",
+      "entries": [
+        { "name": "single",            "host": "post" },
+        { "name": "single-artist",     "host": "artist" },
+        { "name": "single-class",      "host": "class" },
+        { "name": "single-event",      "host": "event" },
+        { "name": "single-production", "host": "production" },
+        { "name": "single-supporter",  "host": "supporter" },
+        { "name": "single-venue",      "host": "venue" },
+        { "name": "search",            "url": "@home/?s=rehearsal" },
+        { "name": "archive-press",     "host": "term", "file": "archive" }
+      ]
+    }
+  }
+}

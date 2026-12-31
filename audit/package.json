@@ -1,0 +1,11 @@
+{
+  "name": "theatrum-design-audit",
+  "version": "1.0.0",
+  "description": "Playwright tooling behind the wp audit command",
+  "private": true,
+  "type": "commonjs",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}
