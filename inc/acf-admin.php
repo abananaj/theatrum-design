@@ -2,7 +2,7 @@
 /**
  * ACF edit-screen styling: tinted accordion labels so sections read apart from fields (Anna, Oct 6).
  *
- * @package theatrum-admin
+ * @package theatrum-design
  */
 
 if ( ! defined('ABSPATH')) {

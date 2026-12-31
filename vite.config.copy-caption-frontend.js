@@ -10,7 +10,7 @@ export default defineConfig({
 				entryFileNames: 'copy-caption-frontend.js',
 				assetFileNames: '[name].[ext]',
 				format: 'iife',
-				name: 'TheatrumAdminCopyCaptionFrontend',
+				name: 'TheatrumDesignCopyCaptionFrontend',
 			},
 		},
 	},

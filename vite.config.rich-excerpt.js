@@ -9,7 +9,7 @@ export default defineConfig({
 			output: {
 				entryFileNames: 'rich-excerpt.js',
 				format: 'iife',
-				name: 'TheatrumAdminRichExcerpt',
+				name: 'TheatrumDesignRichExcerpt',
 				globals: {
 					'@wordpress/element': 'wp.element',
 					'@wordpress/data': 'wp.data',

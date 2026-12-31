@@ -57,7 +57,7 @@ add_filter(
     }
     $url                          = admin_url('admin.php?page=chance-patterns');
     $views['ct_grouped_overview'] =
-    '<a href="' . esc_url($url) . '">' . esc_html__('Grouped Overview', 'theatrum-admin') . '</a>';
+    '<a href="' . esc_url($url) . '">' . esc_html__('Grouped Overview', 'theatrum-design') . '</a>';
     return $views;
     }
 );
@@ -96,7 +96,7 @@ add_action(
     if ($post_type !== 'wp_block') { return;
     }
     $selected = isset($_GET['wp_pattern_category']) ? sanitize_text_field(wp_unslash($_GET['wp_pattern_category'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only list filter.
-    echo '<label for="filter-by-pattern-category" class="screen-reader-text">' . esc_html__('Filter by pattern category', 'theatrum-admin') . '</label>';
+    echo '<label for="filter-by-pattern-category" class="screen-reader-text">' . esc_html__('Filter by pattern category', 'theatrum-design') . '</label>';
     wp_dropdown_categories(
         [
         'taxonomy'        => 'wp_pattern_category',
@@ -104,7 +104,7 @@ add_action(
         'id'              => 'filter-by-pattern-category',
         'value_field'     => 'slug',
         'selected'        => $selected,
-        'show_option_all' => __('All pattern categories', 'theatrum-admin'),
+        'show_option_all' => __('All pattern categories', 'theatrum-design'),
         'hide_empty'      => false,
         'hierarchical'    => true,
         'orderby'         => 'name',
@@ -123,9 +123,9 @@ add_filter(
     foreach ($columns as $key => $label) {
       $new[$key] = $label;
       if ($key === 'title') {
-        $new['pattern_category'] = __('Category', 'theatrum-admin');
-        $new['pattern_tags']     = __('Tags', 'theatrum-admin');
-        $new['pattern_usage']    = __('Used In', 'theatrum-admin');
+        $new['pattern_category'] = __('Category', 'theatrum-design');
+        $new['pattern_tags']     = __('Tags', 'theatrum-design');
+        $new['pattern_usage']    = __('Used In', 'theatrum-design');
       }
     }
     return $new;

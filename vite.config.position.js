@@ -10,7 +10,7 @@ export default defineConfig({
 				entryFileNames: 'position-controls.js',
 				assetFileNames: '[name].[ext]',
 				format: 'iife',
-				name: 'TheatrumAdminPosition',
+				name: 'TheatrumDesignPosition',
 				globals: {
 					'@wordpress/element': 'wp.element',
 					'@wordpress/hooks': 'wp.hooks',

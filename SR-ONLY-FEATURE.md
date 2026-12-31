@@ -27,7 +27,7 @@ When the sr-only class is applied to the block, it will:
 - `inc/sr-only-blocks.php` - Backend attribute registration and rendering logic
 - `src/sr-only-blocks.ts` - Editor UI controls and visual indicators
 - `src/sr-only.scss` - Styles for sr-only class and editor badge
-- `theatrum-admin.php` - Plugin initialization and asset enqueueing
+- `theatrum-design.php` - Plugin initialization and asset enqueueing
 - `vite.config.js` - Build configuration
 - `package.json` - Dependencies
 
@@ -61,7 +61,7 @@ When the sr-only class is applied to the block, it will:
 
 ## Build Process:
 ```bash
-cd wp-content/plugins/theatrum-admin
+cd wp-content/plugins/theatrum-design
 npm install  # Install dependencies
 npm run build # Build the assets
 ```

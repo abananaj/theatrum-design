@@ -12,8 +12,8 @@
   See .audit/config/DEVIATIONS.md for why the exclusions below exist, and
   GLOBAL_REVIEW.md Part 1 for the standards research behind every choice here.
 -->
-<ruleset name="theatrum-admin">
-	<description>WordPress coding standards for theatrum-admin, rendered from .audit/config/phpcs.template.xml</description>
+<ruleset name="theatrum-design">
+	<description>WordPress coding standards for theatrum-design, rendered from .audit/config/phpcs.template.xml</description>
 
 	<file>.</file>
 
@@ -121,7 +121,7 @@
 	<rule ref="WordPress.WP.I18n">
 		<properties>
 			<property name="text_domain" type="array">
-				<element value="theatrum-admin"/>
+				<element value="theatrum-design"/>
 			</property>
 		</properties>
 	</rule>

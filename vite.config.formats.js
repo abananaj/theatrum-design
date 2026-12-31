@@ -10,7 +10,7 @@ export default defineConfig({
 				entryFileNames: 'custom-formats.js',
 				assetFileNames: '[name].[ext]',
 				format: 'iife',
-				name: 'TheatrumAdminFormats',
+				name: 'TheatrumDesignFormats',
 				globals: {
 					'@wordpress/element': 'wp.element',
 					'@wordpress/block-editor': 'wp.blockEditor',

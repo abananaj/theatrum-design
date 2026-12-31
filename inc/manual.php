@@ -107,8 +107,8 @@ function chance_manual_is_written($topic) {
  */
 function chance_manual_menu() {
 add_menu_page(
-    __('Site Manual', 'theatrum-admin'),
-    __('Site Manual', 'theatrum-admin'),
+    __('Site Manual', 'theatrum-design'),
+    __('Site Manual', 'theatrum-design'),
     'edit_posts',
     CHANCE_MANUAL_SLUG,
     'chance_render_manual_page',
@@ -124,7 +124,7 @@ add_action('admin_menu', 'chance_manual_menu', 9);
 function chance_manual_submenu() {
   global $submenu;
 
-  $rows = [[__('Contents', 'theatrum-admin'), 'edit_posts', CHANCE_MANUAL_SLUG, __('Contents', 'theatrum-admin')]];
+  $rows = [[__('Contents', 'theatrum-design'), 'edit_posts', CHANCE_MANUAL_SLUG, __('Contents', 'theatrum-design')]];
   foreach (chance_manual_manifest() as $group) {
     $first = array_key_first($group['topics']);
     if ($first) {
@@ -290,10 +290,10 @@ function chance_manual_see($slug, $label = '') {
  */
 function chance_manual_render_nav($current) {
   echo '<nav class="ct-manual__nav" aria-label="' .
-    esc_attr__('Manual contents', 'theatrum-admin') . '">';
+    esc_attr__('Manual contents', 'theatrum-design') . '">';
 
   echo '<a class="ct-manual__contents' . ('' === $current ? ' is-current' : '') . '" href="' .
-    esc_url(chance_manual_url()) . '">' . esc_html__('Contents', 'theatrum-admin') . '</a>';
+    esc_url(chance_manual_url()) . '">' . esc_html__('Contents', 'theatrum-design') . '</a>';
 
   foreach (chance_manual_manifest() as $group) {
     echo '<h2 class="ct-manual__group">' . esc_html($group['label']) . '</h2><ul>';
@@ -326,7 +326,7 @@ function chance_manual_render_nav($current) {
 function chance_manual_render_index() {
 echo '<p class="ct-manual__lead">' . esc_html__(
     'How to run the Chance Theater website. If you read only three things, read the ones marked "start here" — they cover the mistakes that are hard to undo.',
-    'theatrum-admin'
+    'theatrum-design'
 ) . '</p>';
 
   foreach (chance_manual_manifest() as $group) {
@@ -340,12 +340,12 @@ echo '<p class="ct-manual__lead">' . esc_html__(
 
       if ( ! empty($topic['key'])) {
         echo ' <span class="ct-manual__badge ct-manual__badge--key">' .
-          esc_html__('start here', 'theatrum-admin') . '</span>';
+          esc_html__('start here', 'theatrum-design') . '</span>';
       }
 
       if ( ! chance_manual_is_written($topic)) {
         echo ' <span class="ct-manual__badge">' .
-          esc_html__('not written yet', 'theatrum-admin') . '</span>';
+          esc_html__('not written yet', 'theatrum-design') . '</span>';
       }
 
       echo '</dt>';
@@ -399,12 +399,12 @@ function chance_manual_render_pager($current) {
 function chance_manual_render_topic($topic) {
   if ( ! chance_manual_is_written($topic)) {
     echo '<div class="notice notice-info inline ct-manual__stub"><p><strong>' .
-      esc_html__('This section has not been written yet.', 'theatrum-admin') . '</strong> ' .
-      esc_html__('It is on the list. Until it lands, ask and the answer will end up here.', 'theatrum-admin') .
+      esc_html__('This section has not been written yet.', 'theatrum-design') . '</strong> ' .
+      esc_html__('It is on the list. Until it lands, ask and the answer will end up here.', 'theatrum-design') .
       '</p></div>';
 
     if ( ! empty($topic['summary'])) {
-      echo '<p>' . esc_html__('It will cover:', 'theatrum-admin') . ' ' .
+      echo '<p>' . esc_html__('It will cover:', 'theatrum-design') . ' ' .
         esc_html($topic['summary']) . '</p>';
     }
 
@@ -422,7 +422,7 @@ function chance_manual_render_topic($topic) {
 echo '<p class="ct-manual__updated">' . esc_html(
     sprintf(
       /* translators: %s: the date this topic was last edited. */
-        __('Last updated %s', 'theatrum-admin'),
+        __('Last updated %s', 'theatrum-design'),
         date_i18n(get_option('date_format'), filemtime($path))
     )
 ) . '</p>';
@@ -435,7 +435,7 @@ echo '<p class="ct-manual__updated">' . esc_html(
  */
 function chance_render_manual_page() {
   if ( ! current_user_can('edit_posts')) {
-    wp_die(esc_html__('You do not have permission to view the site manual.', 'theatrum-admin'));
+    wp_die(esc_html__('You do not have permission to view the site manual.', 'theatrum-design'));
   }
 
   // Read-only navigation of first-party docs; this page changes no state.
@@ -451,7 +451,7 @@ function chance_render_manual_page() {
     echo '<p class="ct-manual__crumb">' . esc_html($topic['group_label']) . '</p>';
     echo '<h1 class="wp-heading-inline">' . esc_html($topic['title']) . '</h1>';
   } else {
-    echo '<h1 class="wp-heading-inline">' . esc_html__('Site Manual', 'theatrum-admin') . '</h1>';
+    echo '<h1 class="wp-heading-inline">' . esc_html__('Site Manual', 'theatrum-design') . '</h1>';
   }
 
   // Core's common.js relocates admin notices to this marker — without it, it falls back to the first heading, dropping notices into the sidebar nav.

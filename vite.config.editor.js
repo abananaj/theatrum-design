@@ -10,7 +10,7 @@ export default defineConfig({
 				entryFileNames: 'sr-only-blocks.js',
 				assetFileNames: '[name].[ext]',
 				format: 'iife',
-				name: 'TheatrumAdminEditor',
+				name: 'TheatrumDesignEditor',
 				globals: {
 					'@wordpress/element': 'wp.element',
 					'@wordpress/hooks': 'wp.hooks',

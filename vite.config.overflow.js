@@ -10,7 +10,7 @@ export default defineConfig({
 				entryFileNames: 'overflow-controls.js',
 				assetFileNames: '[name].[ext]',
 				format: 'iife',
-				name: 'TheatrumAdminOverflow',
+				name: 'TheatrumDesignOverflow',
 				globals: {
 					'@wordpress/element': 'wp.element',
 					'@wordpress/hooks': 'wp.hooks',

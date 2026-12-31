@@ -1,12 +1,12 @@
 <?php
 
 /**
- * Plugin Name: Theatrum Admin
+ * Plugin Name: Theatrum Design
  * Plugin URI:  https://theatrum.dev
- * Description: WP admin interface customizations for columns, submenus, and design system pages.
- * Version:     1.0.0
+ * Description: WP admin and block editor customizations, design system pages and the site manual, plus local-only breakpoint and pattern audits.
+ * Version:     2.0.0
  * Author:      Anna Jennings (Theatrum Mundi)
- * Text Domain: theatrum-admin
+ * Text Domain: theatrum-design
  * Requires at least: 6.7
  * Requires PHP: 8.2
  * License: GPL-2.0-or-later
@@ -16,28 +16,34 @@ if ( ! defined('ABSPATH')) {
   exit;
 }
 
-define('THEATRUM_ADMIN_DIR', plugin_dir_path(__FILE__) . 'inc/');
+define('THEATRUM_DESIGN_DIR', plugin_dir_path(__FILE__) . 'inc/');
 
 /**
  * Load this plugin's translation files.
  */
-function theatrum_admin_load_textdomain() {
-  load_plugin_textdomain('theatrum-admin', false, dirname(plugin_basename(__FILE__)) . '/languages');
+function theatrum_design_load_textdomain() {
+  load_plugin_textdomain('theatrum-design', false, dirname(plugin_basename(__FILE__)) . '/languages');
 }
-add_action('init', 'theatrum_admin_load_textdomain');
+add_action('init', 'theatrum_design_load_textdomain');
 
-require_once THEATRUM_ADMIN_DIR . 'manual.php';
-require_once THEATRUM_ADMIN_DIR . 'submenus.php';
-require_once THEATRUM_ADMIN_DIR . 'media-library-assistant.php';
-require_once THEATRUM_ADMIN_DIR . 'patterns-admin.php';
-require_once THEATRUM_ADMIN_DIR . 'design-system.php';
-require_once THEATRUM_ADMIN_DIR . 'sr-only-blocks.php';
-require_once THEATRUM_ADMIN_DIR . 'position-controls.php';
-require_once THEATRUM_ADMIN_DIR . 'overflow-controls.php';
-require_once THEATRUM_ADMIN_DIR . 'z-index-controls.php';
-require_once THEATRUM_ADMIN_DIR . 'copy-caption.php';
-require_once THEATRUM_ADMIN_DIR . 'acf-admin.php';
-require_once THEATRUM_ADMIN_DIR . 'rich-excerpt.php';
+require_once THEATRUM_DESIGN_DIR . 'manual.php';
+require_once THEATRUM_DESIGN_DIR . 'submenus.php';
+require_once THEATRUM_DESIGN_DIR . 'media-library-assistant.php';
+require_once THEATRUM_DESIGN_DIR . 'patterns-admin.php';
+require_once THEATRUM_DESIGN_DIR . 'design-system.php';
+require_once THEATRUM_DESIGN_DIR . 'sr-only-blocks.php';
+require_once THEATRUM_DESIGN_DIR . 'position-controls.php';
+require_once THEATRUM_DESIGN_DIR . 'overflow-controls.php';
+require_once THEATRUM_DESIGN_DIR . 'z-index-controls.php';
+require_once THEATRUM_DESIGN_DIR . 'copy-caption.php';
+require_once THEATRUM_DESIGN_DIR . 'acf-admin.php';
+require_once THEATRUM_DESIGN_DIR . 'rich-excerpt.php';
+
+// Local-only audit tooling; deploys strip audit/, so it may not exist.
+$theatrum_design_audit = plugin_dir_path(__FILE__) . 'audit/bootstrap.php';
+if (file_exists($theatrum_design_audit)) {
+  require_once $theatrum_design_audit;
+}
 
 /**
  * Enqueue SR-Only block editor script (outer editor UI — block filters)

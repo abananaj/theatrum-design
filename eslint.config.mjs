@@ -104,7 +104,7 @@ export default [
 			],
 		},
 		rules: {
-			'@wordpress/i18n-text-domain': [ 'error', { allowedTextDomain: 'theatrum-admin' } ],
+			'@wordpress/i18n-text-domain': [ 'error', { allowedTextDomain: 'theatrum-design' } ],
 		},
 	},
 ];

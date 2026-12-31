@@ -2,7 +2,7 @@
 
 /**
  * Custom CSS Support for All Blocks — adds a customCSS field to the styles panel for all blocks.
- * Parked (see commented require_once in theatrum-admin.php): chance_sanitize_block_custom_css() is a denylist, not a parser, so it can't guarantee it covers every CSS injection vector — re-review before enabling for any role below manage_options.
+ * Parked (see commented require_once in theatrum-design.php): chance_sanitize_block_custom_css() is a denylist, not a parser, so it can't guarantee it covers every CSS injection vector — re-review before enabling for any role below manage_options.
  */
 
 if ( ! defined('ABSPATH')) {

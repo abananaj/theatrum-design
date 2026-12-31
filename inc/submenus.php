@@ -238,13 +238,13 @@ add_action(
 
 // ── Seasons top-level menu: seasons and new season page, divider, then Series and Season Settings (Anna, Oct 8). Global Categories and Tags stay top-level. ──
 
-define('THEATRUM_ADMIN_SEASONS_MENU', 'edit-tags.php?taxonomy=season');
+define('THEATRUM_DESIGN_SEASONS_MENU', 'edit-tags.php?taxonomy=season');
 
 // Registered early (before ACF's priority-99 options pages) so the Settings sub-page resolves its hook against this parent.
 add_action(
     'admin_menu',
     function () {
-    add_menu_page(__('Seasons', 'theatrum-admin'), __('Seasons', 'theatrum-admin'), 'manage_categories', THEATRUM_ADMIN_SEASONS_MENU, '', 'dashicons-calendar-alt', 51);
+    add_menu_page(__('Seasons', 'theatrum-design'), __('Seasons', 'theatrum-design'), 'manage_categories', THEATRUM_DESIGN_SEASONS_MENU, '', 'dashicons-calendar-alt', 51);
     },
     9
 );
@@ -253,10 +253,10 @@ add_action(
     'admin_menu',
     function () {
     global $menu, $submenu;
-    $parent = THEATRUM_ADMIN_SEASONS_MENU;
+    $parent = THEATRUM_DESIGN_SEASONS_MENU;
 
     // Top-level Tags (before the separator before Appearance); Global Categories registers its own top-level item in chance-ollie nomenclature.php.
-    $menu[58] = array(__('Tags', 'theatrum-admin'), 'edit_posts', 'edit-tags.php?taxonomy=post_tag', __('Tags', 'theatrum-admin'), 'menu-top menu-icon-post_tag', 'menu-posts-post_tag', 'dashicons-tag');
+    $menu[58] = array(__('Tags', 'theatrum-design'), 'edit_posts', 'edit-tags.php?taxonomy=post_tag', __('Tags', 'theatrum-design'), 'menu-top menu-icon-post_tag', 'menu-posts-post_tag', 'dashicons-tag');
 
     // Settings is the ACF options page (chance-ollie season.php); kept last, its link is fixed up in the PHP_INT_MAX pass below.
     $settings = array();
@@ -268,10 +268,10 @@ add_action(
 
     $submenu[$parent] = array_merge(
         array(
-        array(__('All Seasons', 'theatrum-admin'), 'manage_categories', $parent, __('All Seasons', 'theatrum-admin')),
-        array(__('New Season', 'theatrum-admin'), 'edit_pages', 'post-new.php?post_type=page&ct_layout=season', __('New Season', 'theatrum-admin')),
+        array(__('All Seasons', 'theatrum-design'), 'manage_categories', $parent, __('All Seasons', 'theatrum-design')),
+        array(__('New Season', 'theatrum-design'), 'edit_pages', 'post-new.php?post_type=page&ct_layout=season', __('New Season', 'theatrum-design')),
         array('<span class="ct-sub-sep"></span>', 'read', '#sep-seasons', '', 'ct-submenu-separator'),
-        array(__('Series', 'theatrum-admin'), 'manage_categories', 'edit-tags.php?taxonomy=series', __('Series', 'theatrum-admin')),
+        array(__('Series', 'theatrum-design'), 'manage_categories', 'edit-tags.php?taxonomy=series', __('Series', 'theatrum-design')),
         ),
         $settings
     );
@@ -284,9 +284,9 @@ add_action(
     'admin_menu',
     function () {
     global $submenu;
-    foreach ($submenu[THEATRUM_ADMIN_SEASONS_MENU] ?? array() as $index => $item) {
+    foreach ($submenu[THEATRUM_DESIGN_SEASONS_MENU] ?? array() as $index => $item) {
       if (isset($item[2]) && 'season-settings' === $item[2]) {
-        $submenu[THEATRUM_ADMIN_SEASONS_MENU][$index][2] = 'admin.php?page=season-settings';
+        $submenu[THEATRUM_DESIGN_SEASONS_MENU][$index][2] = 'admin.php?page=season-settings';
       }
     }
     },
@@ -300,13 +300,13 @@ add_filter(
     global $pagenow;
     $screen = get_current_screen();
     if ($screen && in_array($screen->taxonomy, array('season', 'series'), true)) {
-      return THEATRUM_ADMIN_SEASONS_MENU;
+      return THEATRUM_DESIGN_SEASONS_MENU;
     }
     if ($screen && 'post_tag' === $screen->taxonomy && empty($_GET['post_type'])) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only admin menu highlight; no state change.
       return 'edit-tags.php?taxonomy=post_tag';
     }
     if ('post-new.php' === $pagenow && isset($_GET['ct_layout']) && 'season' === $_GET['ct_layout']) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only admin menu highlight; no state change.
-      return THEATRUM_ADMIN_SEASONS_MENU;
+      return THEATRUM_DESIGN_SEASONS_MENU;
     }
     return $parent_file;
     },
@@ -388,7 +388,7 @@ add_filter(
       return $columns;
     }
     unset($columns['posts']);
-    $columns['ct_all_posts'] = __('Posts', 'theatrum-admin');
+    $columns['ct_all_posts'] = __('Posts', 'theatrum-design');
     return $columns;
     }
 );

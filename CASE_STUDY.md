@@ -1,6 +1,6 @@
-# theatrum-admin — Admin & Editor Customization
+# theatrum-design — Admin & Editor Customization
 
-> First draft. Component deep-dive; project-level story lives in the [root case study](../../../CASE_STUDY.md).
+> Covers the admin and editor side, built as `theatrum-admin` and renamed in 2.0.0. First draft. Component deep-dive; project-level story lives in the [root case study](../../../CASE_STUDY.md).
 
 The smallest plugin by commit count, and the one the client touches most — it shapes what the editing experience actually feels like.
 

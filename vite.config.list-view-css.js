@@ -10,7 +10,7 @@ export default defineConfig({
 				entryFileNames: 'list-view-css-indicator.js',
 				assetFileNames: '[name].[ext]',
 				format: 'iife',
-				name: 'TheatrumAdminListViewCssIndicator',
+				name: 'TheatrumDesignListViewCssIndicator',
 				globals: {
 					'@wordpress/data': 'wp.data',
 				},

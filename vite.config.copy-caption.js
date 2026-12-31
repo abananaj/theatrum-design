@@ -10,7 +10,7 @@ export default defineConfig({
 				entryFileNames: 'copy-caption.js',
 				assetFileNames: '[name].[ext]',
 				format: 'iife',
-				name: 'TheatrumAdminEditor',
+				name: 'TheatrumDesignEditor',
 				globals: {
 					'@wordpress/element': 'wp.element',
 					'@wordpress/hooks': 'wp.hooks',

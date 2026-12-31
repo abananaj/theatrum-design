@@ -10,7 +10,7 @@ export default defineConfig({
 				entryFileNames: 'z-index-controls.js',
 				assetFileNames: '[name].[ext]',
 				format: 'iife',
-				name: 'TheatrumAdminZIndex',
+				name: 'TheatrumDesignZIndex',
 				globals: {
 					'@wordpress/element': 'wp.element',
 					'@wordpress/hooks': 'wp.hooks',

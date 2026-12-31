@@ -1,6 +1,6 @@
 {
-	"name": "abananaj/theatrum-admin",
-	"description": "PHPCS/WPCS toolchain for theatrum-admin, rendered from .audit/config/composer.template.json — do not edit require-dev by hand, run .build/sh/audit.sh sync.",
+	"name": "abananaj/theatrum-design",
+	"description": "PHPCS/WPCS toolchain for theatrum-design, rendered from .audit/config/composer.template.json — do not edit require-dev by hand, run .build/sh/audit.sh sync.",
 	"type": "project",
 	"license": "proprietary",
 	"require-dev": {

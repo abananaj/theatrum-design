@@ -23,189 +23,189 @@ if ( ! defined('ABSPATH')) {
 return [
 
   'start-here' => [
-    'label'  => __('Start here', 'theatrum-admin'),
+    'label'  => __('Start here', 'theatrum-design'),
     'topics' => [
       'how-to-use'      => [
-        'title'   => __('How to use this manual', 'theatrum-admin'),
-        'summary' => __('What is in here, the five rules that matter most, and who to ask when you are stuck.', 'theatrum-admin'),
+        'title'   => __('How to use this manual', 'theatrum-design'),
+        'summary' => __('What is in here, the five rules that matter most, and who to ask when you are stuck.', 'theatrum-design'),
         'key'     => true,
       ],
       'your-account'    => [
-        'title'   => __('Your account and what you can do', 'theatrum-admin'),
-        'summary' => __('Administrators and Editors, what each can see, and keeping your login safe.', 'theatrum-admin'),
+        'title'   => __('Your account and what you can do', 'theatrum-design'),
+        'summary' => __('Administrators and Editors, what each can see, and keeping your login safe.', 'theatrum-design'),
       ],
       'admin-menu-tour' => [
-        'title'   => __('A tour of the admin menu', 'theatrum-admin'),
-        'summary' => __('The sidebar is customised for this site — what each item is and where the surprises are.', 'theatrum-admin'),
+        'title'   => __('A tour of the admin menu', 'theatrum-design'),
+        'summary' => __('The sidebar is customised for this site — what each item is and where the surprises are.', 'theatrum-design'),
       ],
     ],
   ],
 
   'workflows'  => [
-    'label'  => __('Common workflows', 'theatrum-admin'),
+    'label'  => __('Common workflows', 'theatrum-design'),
     'topics' => [
       'workflow-new-season'               => [
-        'title'   => __('Putting a whole season up', 'theatrum-admin'),
-        'summary' => __('Season, then productions, then credits, then events — in the order that causes the least trouble.', 'theatrum-admin'),
+        'title'   => __('Putting a whole season up', 'theatrum-design'),
+        'summary' => __('Season, then productions, then credits, then events — in the order that causes the least trouble.', 'theatrum-design'),
         'key'     => true,
       ],
       'workflow-new-page'                 => [
-        'title'   => __('Making a new page', 'theatrum-admin'),
-        'summary' => __('Parent, featured image, the shared page header, sections that build the page navigation, and linking it from its parent.', 'theatrum-admin'),
+        'title'   => __('Making a new page', 'theatrum-design'),
+        'summary' => __('Parent, featured image, the shared page header, sections that build the page navigation, and linking it from its parent.', 'theatrum-design'),
         'key'     => true,
       ],
       'workflow-production-photos'        => [
-        'title'   => __('Adding production photos', 'theatrum-admin'),
-        'summary' => __('Uploading a batch of photos, and the second step that actually puts them on the show page.', 'theatrum-admin'),
+        'title'   => __('Adding production photos', 'theatrum-design'),
+        'summary' => __('Uploading a batch of photos, and the second step that actually puts them on the show page.', 'theatrum-design'),
       ],
       'workflow-production-post'          => [
-        'title'   => __('Putting a blog post on a show\'s page', 'theatrum-admin'),
-        'summary' => __('Write the post, then link it to the production with one field.', 'theatrum-admin'),
+        'title'   => __('Putting a blog post on a show\'s page', 'theatrum-design'),
+        'summary' => __('Write the post, then link it to the production with one field.', 'theatrum-design'),
       ],
       'workflow-gallery-post'             => [
-        'title'   => __('A photo gallery post', 'theatrum-admin'),
-        'summary' => __('A post made of production photos, and the category that unlocks the gallery field.', 'theatrum-admin'),
+        'title'   => __('A photo gallery post', 'theatrum-design'),
+        'summary' => __('A post made of production photos, and the category that unlocks the gallery field.', 'theatrum-design'),
       ],
       'workflow-auditions'                => [
-        'title'   => __('Putting an audition up', 'theatrum-admin'),
-        'summary' => __('Creating the event, pointing it at the show it is casting, and adding the signup form.', 'theatrum-admin'),
+        'title'   => __('Putting an audition up', 'theatrum-design'),
+        'summary' => __('Creating the event, pointing it at the show it is casting, and adding the signup form.', 'theatrum-design'),
       ],
       'workflow-press-release-production' => [
-        'title'   => __('A press release on a show', 'theatrum-admin'),
-        'summary' => __('What counts as a press release here, and how to attach one to a production.', 'theatrum-admin'),
+        'title'   => __('A press release on a show', 'theatrum-design'),
+        'summary' => __('What counts as a press release here, and how to attach one to a production.', 'theatrum-design'),
       ],
       'workflow-press-release-season'     => [
-        'title'   => __('A season press release', 'theatrum-admin'),
-        'summary' => __('The same job on a season rather than a single show.', 'theatrum-admin'),
+        'title'   => __('A season press release', 'theatrum-design'),
+        'summary' => __('The same job on a season rather than a single show.', 'theatrum-design'),
       ],
       'workflow-event-form-page'          => [
-        'title'   => __('A form page for an event', 'theatrum-admin'),
-        'summary' => __('Event sub-pages, and getting a WPForms form onto one.', 'theatrum-admin'),
+        'title'   => __('A form page for an event', 'theatrum-design'),
+        'summary' => __('Event sub-pages, and getting a WPForms form onto one.', 'theatrum-design'),
       ],
     ],
   ],
 
   'content'    => [
-    'label'  => __('Putting content on the site', 'theatrum-admin'),
+    'label'  => __('Putting content on the site', 'theatrum-design'),
     'topics' => [
       'adding-a-production'       => [
-        'title'   => __('Adding a production', 'theatrum-admin'),
-        'summary' => __('The full walkthrough for putting a show on the site, start to finish.', 'theatrum-admin'),
+        'title'   => __('Adding a production', 'theatrum-design'),
+        'summary' => __('The full walkthrough for putting a show on the site, start to finish.', 'theatrum-design'),
         'key'     => true,
         'screens' => ['production'],
       ],
       'titles'                    => [
-        'title'   => __('Pretitle, short title and subtitle', 'theatrum-admin'),
-        'summary' => __('The three extra title fields, which cards use them, and what not to put in a title.', 'theatrum-admin'),
+        'title'   => __('Pretitle, short title and subtitle', 'theatrum-design'),
+        'summary' => __('The three extra title fields, which cards use them, and what not to put in a title.', 'theatrum-design'),
       ],
       'production-credits'        => [
-        'title'   => __('Cast and creative credits', 'theatrum-admin'),
-        'summary' => __('Using the Credits Manager on a production: Cast, Creative Team and Producers.', 'theatrum-admin'),
+        'title'   => __('Cast and creative credits', 'theatrum-design'),
+        'summary' => __('Using the Credits Manager on a production: Cast, Creative Team and Producers.', 'theatrum-design'),
         'key'     => true,
         'screens' => ['production'],
       ],
       'adding-events'             => [
-        'title'   => __('Events and performance dates', 'theatrum-admin'),
-        'summary' => __('Creating events, linking them to a production, and handling two-date events.', 'theatrum-admin'),
+        'title'   => __('Events and performance dates', 'theatrum-design'),
+        'summary' => __('Creating events, linking them to a production, and handling two-date events.', 'theatrum-design'),
       ],
       'adding-an-artist'          => [
-        'title'   => __('Adding an artist', 'theatrum-admin'),
-        'summary' => __('Headshots, bios, the links list, and how artist tags work.', 'theatrum-admin'),
+        'title'   => __('Adding an artist', 'theatrum-design'),
+        'summary' => __('Headshots, bios, the links list, and how artist tags work.', 'theatrum-design'),
       ],
       'classes-venues-supporters' => [
-        'title'   => __('Classes, venues and supporters', 'theatrum-admin'),
-        'summary' => __('The three smaller content types and the fields each one needs.', 'theatrum-admin'),
+        'title'   => __('Classes, venues and supporters', 'theatrum-design'),
+        'summary' => __('The three smaller content types and the fields each one needs.', 'theatrum-design'),
       ],
       'blog-posts'                => [
-        'title'   => __('Blog posts and news', 'theatrum-admin'),
-        'summary' => __('Writing a post, and linking it to a production or event.', 'theatrum-admin'),
+        'title'   => __('Blog posts and news', 'theatrum-design'),
+        'summary' => __('Writing a post, and linking it to a production or event.', 'theatrum-design'),
       ],
     ],
   ],
 
   'pages'      => [
-    'label'  => __('Pages and layout', 'theatrum-admin'),
+    'label'  => __('Pages and layout', 'theatrum-design'),
     'topics' => [
       'editing-a-page'     => [
-        'title'   => __('Editing a page', 'theatrum-admin'),
-        'summary' => __('Working with blocks, and the blocks that were built specifically for this site.', 'theatrum-admin'),
+        'title'   => __('Editing a page', 'theatrum-design'),
+        'summary' => __('Working with blocks, and the blocks that were built specifically for this site.', 'theatrum-design'),
       ],
       'patterns'           => [
-        'title'   => __('Patterns — read this before you edit one', 'theatrum-admin'),
-        'summary' => __('Most patterns on this site are shared. Editing one changes every page that uses it.', 'theatrum-admin'),
+        'title'   => __('Patterns — read this before you edit one', 'theatrum-design'),
+        'summary' => __('Most patterns on this site are shared. Editing one changes every page that uses it.', 'theatrum-design'),
         'key'     => true,
         'screens' => ['edit-wp_block'],
       ],
       'home-page'          => [
-        'title'   => __('The home page', 'theatrum-admin'),
-        'summary' => __('What each home page box shows, the Featured Post pin, and the two rows to move on each season.', 'theatrum-admin'),
+        'title'   => __('The home page', 'theatrum-design'),
+        'summary' => __('What each home page box shows, the Featured Post pin, and the two rows to move on each season.', 'theatrum-design'),
       ],
       'seasons-and-series' => [
-        'title'   => __('Seasons and series', 'theatrum-admin'),
-        'summary' => __('How a season page is assembled and how to move the site on to a new season.', 'theatrum-admin'),
+        'title'   => __('Seasons and series', 'theatrum-design'),
+        'summary' => __('How a season page is assembled and how to move the site on to a new season.', 'theatrum-design'),
       ],
     ],
   ],
 
   'blocks'     => [
-    'label'  => __('Blocks', 'theatrum-admin'),
+    'label'  => __('Blocks', 'theatrum-design'),
     'topics' => [
       'blocks-meta'       => [
-        'title'   => __('Meta Blocks', 'theatrum-admin'),
-        'summary' => __('The blocks that pull post, term and site-option field values onto a page.', 'theatrum-admin'),
+        'title'   => __('Meta Blocks', 'theatrum-design'),
+        'summary' => __('The blocks that pull post, term and site-option field values onto a page.', 'theatrum-design'),
       ],
       'blocks-layout'     => [
-        'title'   => __('Layout Blocks', 'theatrum-admin'),
-        'summary' => __('Carousels, tabs, popovers, tables and the other structural blocks.', 'theatrum-admin'),
+        'title'   => __('Layout Blocks', 'theatrum-design'),
+        'summary' => __('Carousels, tabs, popovers, tables and the other structural blocks.', 'theatrum-design'),
       ],
       'blocks-variations' => [
-        'title'   => __('Production Blocks', 'theatrum-admin'),
-        'summary' => __('Performance dates, press quotes and credits, read from a show\'s Details and Credits.', 'theatrum-admin'),
+        'title'   => __('Production Blocks', 'theatrum-design'),
+        'summary' => __('Performance dates, press quotes and credits, read from a show\'s Details and Credits.', 'theatrum-design'),
       ],
     ],
   ],
 
   'media'      => [
-    'label'  => __('Images and media', 'theatrum-admin'),
+    'label'  => __('Images and media', 'theatrum-design'),
     'topics' => [
       'images-and-media' => [
-        'title'   => __('Images and the media library', 'theatrum-admin'),
-        'summary' => __('Uploading, alt text, choosing the right size, and finding an image again later.', 'theatrum-admin'),
+        'title'   => __('Images and the media library', 'theatrum-design'),
+        'summary' => __('Uploading, alt text, choosing the right size, and finding an image again later.', 'theatrum-design'),
       ],
     ],
   ],
 
   'settings'   => [
-    'label'  => __('Sitewide settings', 'theatrum-admin'),
+    'label'  => __('Sitewide settings', 'theatrum-design'),
     'topics' => [
       'site-options' => [
-        'title'   => __('Site Options', 'theatrum-admin'),
-        'summary' => __('Staff and board listings and fallback images. The current season is set under Seasons → Season Settings.', 'theatrum-admin'),
+        'title'   => __('Site Options', 'theatrum-design'),
+        'summary' => __('Staff and board listings and fallback images. The current season is set under Seasons → Season Settings.', 'theatrum-design'),
         'screens' => ['toplevel_page_site-options'],
       ],
       'forms'        => [
-        'title'   => __('Forms and form entries', 'theatrum-admin'),
-        'summary' => __('Finding submissions, and making small changes to an existing form.', 'theatrum-admin'),
+        'title'   => __('Forms and form entries', 'theatrum-design'),
+        'summary' => __('Finding submissions, and making small changes to an existing form.', 'theatrum-design'),
       ],
     ],
   ],
 
   'trouble'    => [
-    'label'  => __('When something looks wrong', 'theatrum-admin'),
+    'label'  => __('When something looks wrong', 'theatrum-design'),
     'topics' => [
       'why-isnt-my-change-showing' => [
-        'title'   => __('Why isn\'t my change showing?', 'theatrum-admin'),
-        'summary' => __('The usual causes, in the order they are worth checking.', 'theatrum-admin'),
+        'title'   => __('Why isn\'t my change showing?', 'theatrum-design'),
+        'summary' => __('The usual causes, in the order they are worth checking.', 'theatrum-design'),
         'key'     => true,
       ],
       'things-not-to-touch'        => [
-        'title'   => __('Things not to touch', 'theatrum-admin'),
-        'summary' => __('A short list of buttons that cause damage which is slow to undo.', 'theatrum-admin'),
+        'title'   => __('Things not to touch', 'theatrum-design'),
+        'summary' => __('A short list of buttons that cause damage which is slow to undo.', 'theatrum-design'),
         'key'     => true,
       ],
       'accessibility'              => [
-        'title'   => __('Accessibility', 'theatrum-admin'),
-        'summary' => __('Alt text, heading order, link text, and two checks you can run yourself.', 'theatrum-admin'),
+        'title'   => __('Accessibility', 'theatrum-design'),
+        'summary' => __('Alt text, heading order, link text, and two checks you can run yourself.', 'theatrum-design'),
       ],
     ],
   ],

@@ -132,8 +132,8 @@ add_action(
     function () {
     $hook = add_submenu_page(
         'upload.php',
-        __('Icons', 'theatrum-admin'),
-        __('Icons', 'theatrum-admin'),
+        __('Icons', 'theatrum-design'),
+        __('Icons', 'theatrum-design'),
         'upload_files',
         'ct-media-icons',
         '__return_null'

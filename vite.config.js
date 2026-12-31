@@ -12,7 +12,7 @@ export default defineConfig({
 				entryFileNames: '[name].js',
 				assetFileNames: '[name].[ext]',
 				format: 'iife',
-				name: 'TheatrumAdmin',
+				name: 'TheatrumDesign',
 			},
 		},
 	},
